@@ -48,5 +48,6 @@
     age
     tldr
     rip2
+    ast-grep
   ];
 }

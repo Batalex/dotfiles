@@ -29,7 +29,7 @@ formatter = { command = "ruff", args = ["format", "--quiet", "-"] }
 auto-format = true
 rulers = [89]
 language-servers = [
-  { name = "zuban", except-features = [] },
+  { name = "pyright", except-features = [] },
   # { name = "vale", except-features = [] },
 ]
 
