@@ -11,7 +11,7 @@
     };
     craft-ls = {
       url = "https://flakehub.com/f/Batalex/craft-ls/*";
-      inputs.nixpkgs.follows = "nixpkgs-stable";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
