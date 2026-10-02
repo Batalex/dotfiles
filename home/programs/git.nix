@@ -1,4 +1,4 @@
-{...}: {
+{pkgs, ...}: {
   programs.git = {
     enable = true;
     includes = [
@@ -61,4 +61,8 @@
       dark = true;
     };
   };
+
+  home.packages = with pkgs; [
+    diffnav
+  ];
 }
